@@ -8,9 +8,9 @@
     "cadence": "irregular",
     "resourceUrl": "https://data.taipei/api/dataset/745b8808-061f-4f5b-9a62-da1590c049a9/resource/5012e8ba-5ace-4821-8482-ee07c147fd0a/download",
     "encoding": "big5",
-    "sha256": "c87a397f23bd705b7f79622557285b0b3e1c8d99172a7b6feb1471272e781cb8",
-    "sourceModifiedAt": "2026-03-10 16:46:13",
-    "lastSuccessfulImportAt": "2026-09-16T14:18:49.332Z"
+    "sha256": "02881b490b51127cbc049ce0dbeb0216e6c51c091bce12592228d9865f267dc7",
+    "sourceModifiedAt": "2026-11-25 17:42:43",
+    "lastSuccessfulImportAt": "2026-12-07T03:41:29.730Z"
   },
   "cameras": [
     {
@@ -1114,7 +1114,7 @@
       "location": "往台北方向",
       "district": "北投",
       "direction": "北向南",
-      "speedLimit": "70"
+      "speedLimit": "60"
     },
     {
       "id": "101",
@@ -1125,7 +1125,7 @@
       "location": "往淡水方向",
       "district": "北投",
       "direction": "南向北",
-      "speedLimit": "70"
+      "speedLimit": "60"
     },
     {
       "id": "102",
